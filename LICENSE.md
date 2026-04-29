@@ -1,4 +1,4 @@
-
+Experience plants vs brainrots like never before with ultimate Scripts for plants vs brainrots, the #1 Script. Includes teleport and auto-upgrade for
 
 
 
